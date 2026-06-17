@@ -20,6 +20,9 @@ opButton.forEach(function(button){
         else if(button.textContent === 'c'){
             passClear()
         }
+        else if(button.textContent === '⌫'){
+            passBackSpace()
+        }
         else{
             passOperator(button.textContent)
         }
@@ -62,7 +65,9 @@ function passClear(){
     operator = ""
 }
 
-
+function passBackSpace(){
+    display.value = display.value.slice(0,-1)
+}
 
 
 
